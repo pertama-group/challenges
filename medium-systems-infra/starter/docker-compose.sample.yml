@@ -1,0 +1,32 @@
+# Sample Docker Compose Configuration
+# This is a starting point - you'll need to extend this for the challenge
+
+version: '3.8'
+
+services:
+  # Main API service (you'll need to run multiple instances)
+  api:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+      - WEATHER_API_URL=http://weather-api:8081/weather
+    depends_on:
+      - weather-api
+
+  # Mock external weather API
+  weather-api:
+    build:
+      context: .
+      dockerfile: Dockerfile.weather
+    ports:
+      - "8081:8081"
+    environment:
+      - PORT=8081
+      - FAILURE_RATE=0.0  # Set to 0.2 for 20% failure rate during testing
+
+  # TODO: Add load balancer (nginx or similar)
+  # TODO: Add multiple API instances
+  # TODO: Add Prometheus for metrics collection
+  # TODO: Configure health checks

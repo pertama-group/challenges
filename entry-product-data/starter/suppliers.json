@@ -1,0 +1,62 @@
+[
+  {
+    "id": 101,
+    "name": "TechSupply Co",
+    "country": "Singapore",
+    "rating": 4.8
+  },
+  {
+    "id": 102,
+    "name": "Furniture Direct",
+    "country": "Malaysia",
+    "rating": 4.5
+  },
+  {
+    "id": 103,
+    "name": "Accessories Plus",
+    "country": "Thailand",
+    "rating": 4.6
+  },
+  {
+    "id": 104,
+    "name": "Office Essentials",
+    "country": "Indonesia",
+    "rating": 4.7
+  },
+  {
+    "id": 105,
+    "name": "Premium Supplies",
+    "country": "Vietnam",
+    "rating": 4.9
+  },
+  {
+    "id": 106,
+    "name": "Budget Office Gear",
+    "country": "Philippines",
+    "rating": 4.2
+  },
+  {
+    "id": 107,
+    "name": "Enterprise Solutions",
+    "country": "Singapore",
+    "rating": 4.8
+  },
+  {
+    "id": 108,
+    "name": "Global Trade Co",
+    "country": "Hong Kong",
+    "rating": 4.4
+  },
+  {
+    "id": 109,
+    "name": "Quick Ship Supplies",
+    "country": "Thailand",
+    "rating": 4.3
+  },
+  {
+    "id": 110,
+    "name": "Eco Friendly Office",
+    "country": "Malaysia",
+    "rating": 4.6
+  }
+]

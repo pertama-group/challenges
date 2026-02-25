@@ -1,0 +1,53 @@
+id,name,category,price,stock,supplier_id
+1,Wireless Mouse,Electronics,29.99,45,101
+2,USB-C Cable,Electronics,12.50,0,101
+3,Office Chair,Furniture,199.99,23,102
+4,Standing Desk,Furniture,449.00,12,102
+5,Laptop Backpack,Accessories,59.99,78,103
+6,Notebook Set,Office Supplies,15.00,156,104
+7,Blue Pen Pack,Office Supplies,4.99,203,104
+8,Monitor Stand,Electronics,79.99,34,101
+9,Desk Lamp,Furniture,34.99,67,102
+10,Ergonomic Keyboard,Electronics,89.99,28,101
+11,Phone Stand,Accessories,19.99,91,103
+12,Cable Organizer,Accessories,8.99,142,103
+13,Whiteboard Markers,Office Supplies,11.99,87,104
+14,Desk Mat,Accessories,24.99,53,103
+15,Webcam HD,Electronics,69.99,41,101
+16,Headphone Stand,Accessories,22.50,64,103
+17,Task Light,Furniture,42.00,29,102
+18,Filing Cabinet,Furniture,159.99,8,102
+19,USB Hub,Electronics,32.99,76,101
+20,Wall Clock,Accessories,18.99,112,103
+21,Plant Pot,Furniture,12.99,95,
+22,Stapler,Office Supplies,7.50,134,104
+23,Hole Punch,Office Supplies,9.99,88,104
+24,Scissors,Office Supplies,5.99,167,104
+25,Tape Dispenser,Office Supplies,6.99,145,104
+26,Calculator,Electronics,19.99,72,101
+27,Desk Organizer,Accessories,16.99,83,103
+28,Pen Holder,Accessories,8.50,126,103
+29,Mouse Pad,Accessories,9.99,198,103
+30,Cable Clips,Accessories,4.50,231,103
+31,Monitor Arm,Furniture,129.99,15,102
+32,Footrest,Furniture,39.99,43,102
+33,Laptop Stand,Accessories,44.99,57,103
+34,Document Tray,Accessories,13.99,78,103
+35,Magazine Holder,Accessories,11.50,64,103
+36,Bookends,Accessories,17.99,82,103
+37,Desk Fan,Electronics,28.99,38,101
+38,Power Strip,Electronics,24.99,91,101
+39,Extension Cord,Electronics,15.99,103,101
+40,Surge Protector,Electronics,34.99,68,101
+41,Label Maker,Electronics,49.99,32,101
+42,Paper Shredder,Electronics,89.99,19,101
+43,Laminator,Electronics,59.99,24,101
+44,Binding Machine,Electronics,79.99,11,101
+45,Trash Bin,Furniture,22.99,76,102
+46,Recycling Bin,Furniture,24.99,63,102
+47,Storage Box,Accessories,14.99,94,103
+48,File Folders,Office Supplies,8.99,187,104
+49,Sticky Notes,Office Supplies,3.99,245,104
+50,Highlighters,Office Supplies,6.50,-5,104
+51,Invalid Product,Electronics,INVALID,25,101
+52,Test Product,Category123,75.00,30,999
